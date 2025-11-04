@@ -1,0 +1,22 @@
+{
+  "name": "shield74",
+  "version": "1.0.0",
+  "description": "Directory scanner and file management system with intelligent file classification",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "example": "node examples/basic-usage.js",
+    "test": "node tests/test-scanner.js"
+  },
+  "keywords": [
+    "directory",
+    "scanner",
+    "file-management",
+    "classification"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}

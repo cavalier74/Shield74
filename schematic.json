@@ -1,0 +1,214 @@
+{
+  "version": "1.0.0",
+  "generated": "2025-11-04T01:34:26.644Z",
+  "root": {
+    "type": "directory",
+    "name": "src",
+    "path": "/home/user/Shield74/src",
+    "fileCount": 1,
+    "dirCount": 4,
+    "totalSize": 39261,
+    "metadata": {
+      "created": "1970-01-01T00:00:00.000Z",
+      "modified": "2025-11-04T01:32:09.120Z"
+    },
+    "children": [
+      {
+        "type": "directory",
+        "name": "classifier",
+        "path": "/home/user/Shield74/src/classifier",
+        "fileCount": 1,
+        "dirCount": 0,
+        "totalSize": 9179,
+        "metadata": {
+          "created": "1970-01-01T00:00:00.000Z",
+          "modified": "2025-11-04T01:30:34.702Z"
+        },
+        "children": [
+          {
+            "type": "file",
+            "name": "FileClassifier.js",
+            "path": "/home/user/Shield74/src/classifier/FileClassifier.js",
+            "extension": ".js",
+            "size": 9179,
+            "purpose": "source_code",
+            "confidence": 0.8,
+            "classifications": [
+              {
+                "category": "sourceCode",
+                "purpose": "source_code",
+                "confidence": 0.8,
+                "reasons": [
+                  "extension: .js",
+                  "path pattern match"
+                ]
+              }
+            ],
+            "checksum": null,
+            "metadata": {
+              "created": "1970-01-01T00:00:00.000Z",
+              "modified": "2025-11-04T01:30:34.698Z",
+              "isReadable": true,
+              "isWritable": true,
+              "isExecutable": false
+            }
+          }
+        ]
+      },
+      {
+        "type": "file",
+        "name": "index.js",
+        "path": "/home/user/Shield74/src/index.js",
+        "extension": ".js",
+        "size": 5208,
+        "purpose": "source_code",
+        "confidence": 0.8,
+        "classifications": [
+          {
+            "category": "sourceCode",
+            "purpose": "source_code",
+            "confidence": 0.8,
+            "reasons": [
+              "extension: .js",
+              "path pattern match"
+            ]
+          }
+        ],
+        "checksum": null,
+        "metadata": {
+          "created": "1970-01-01T00:00:00.000Z",
+          "modified": "2025-11-04T01:32:09.112Z",
+          "isReadable": true,
+          "isWritable": true,
+          "isExecutable": false
+        }
+      },
+      {
+        "type": "directory",
+        "name": "manager",
+        "path": "/home/user/Shield74/src/manager",
+        "fileCount": 1,
+        "dirCount": 0,
+        "totalSize": 10209,
+        "metadata": {
+          "created": "1970-01-01T00:00:00.000Z",
+          "modified": "2025-11-04T01:31:48.774Z"
+        },
+        "children": [
+          {
+            "type": "file",
+            "name": "FileManager.js",
+            "path": "/home/user/Shield74/src/manager/FileManager.js",
+            "extension": ".js",
+            "size": 10209,
+            "purpose": "source_code",
+            "confidence": 0.8,
+            "classifications": [
+              {
+                "category": "sourceCode",
+                "purpose": "source_code",
+                "confidence": 0.8,
+                "reasons": [
+                  "extension: .js",
+                  "path pattern match"
+                ]
+              }
+            ],
+            "checksum": null,
+            "metadata": {
+              "created": "1970-01-01T00:00:00.000Z",
+              "modified": "2025-11-04T01:31:48.770Z",
+              "isReadable": true,
+              "isWritable": true,
+              "isExecutable": false
+            }
+          }
+        ]
+      },
+      {
+        "type": "directory",
+        "name": "scanner",
+        "path": "/home/user/Shield74/src/scanner",
+        "fileCount": 1,
+        "dirCount": 0,
+        "totalSize": 5822,
+        "metadata": {
+          "created": "1970-01-01T00:00:00.000Z",
+          "modified": "2025-11-04T01:29:54.448Z"
+        },
+        "children": [
+          {
+            "type": "file",
+            "name": "DirectoryScanner.js",
+            "path": "/home/user/Shield74/src/scanner/DirectoryScanner.js",
+            "extension": ".js",
+            "size": 5822,
+            "purpose": "source_code",
+            "confidence": 0.8,
+            "classifications": [
+              {
+                "category": "sourceCode",
+                "purpose": "source_code",
+                "confidence": 0.8,
+                "reasons": [
+                  "extension: .js",
+                  "path pattern match"
+                ]
+              }
+            ],
+            "checksum": null,
+            "metadata": {
+              "created": "1970-01-01T00:00:00.000Z",
+              "modified": "2025-11-04T01:29:54.443Z",
+              "isReadable": true,
+              "isWritable": true,
+              "isExecutable": false
+            }
+          }
+        ]
+      },
+      {
+        "type": "directory",
+        "name": "schematic",
+        "path": "/home/user/Shield74/src/schematic",
+        "fileCount": 1,
+        "dirCount": 0,
+        "totalSize": 8843,
+        "metadata": {
+          "created": "1970-01-01T00:00:00.000Z",
+          "modified": "2025-11-04T01:31:10.175Z"
+        },
+        "children": [
+          {
+            "type": "file",
+            "name": "SchematicGenerator.js",
+            "path": "/home/user/Shield74/src/schematic/SchematicGenerator.js",
+            "extension": ".js",
+            "size": 8843,
+            "purpose": "source_code",
+            "confidence": 0.8,
+            "classifications": [
+              {
+                "category": "sourceCode",
+                "purpose": "source_code",
+                "confidence": 0.8,
+                "reasons": [
+                  "extension: .js",
+                  "path pattern match"
+                ]
+              }
+            ],
+            "checksum": null,
+            "metadata": {
+              "created": "1970-01-01T00:00:00.000Z",
+              "modified": "2025-11-04T01:31:10.171Z",
+              "isReadable": true,
+              "isWritable": true,
+              "isExecutable": false
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
